@@ -73,7 +73,7 @@ export default function Home() {
               2026–27 產季・即將開賣
             </p>
             <h1 className="font-serif text-[clamp(2.25rem,8.5vw,4.25rem)] leading-[1.1] font-black tracking-tight">
-              <span className="block whitespace-nowrap">一口，</span>
+              <span className="block whitespace-nowrap">一口一口，</span>
               <span className="block whitespace-nowrap">
                 清脆的<span className="text-berry">冬天</span>。
               </span>
