@@ -75,7 +75,7 @@ export default function Home() {
             <h1 className="font-serif text-[clamp(2.25rem,8.5vw,4.25rem)] leading-[1.1] font-black tracking-tight">
               <span className="block whitespace-nowrap">一口，</span>
               <span className="block whitespace-nowrap">
-                清脆的<span className="text-berry">冬天</span>。
+                清脆的<span className="text-berry">夏天</span>。
               </span>
             </h1>
             <p className="mt-6 max-w-md text-[15px] leading-loose text-ink/70 sm:mt-8 sm:text-base">
